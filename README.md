@@ -1,3 +1,5 @@
+<p align="center"><b>🇹🇷 Türkçe</b> · <a href="https://github.com/osmnnuri/osmnnuri/blob/main/README.en.md">🇬🇧 English</a></p>
+
 <h1 align="center">Merhaba, ben Osman Nuri 👋</h1>
 
 <p align="center">
