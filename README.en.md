@@ -1,6 +1,6 @@
 <p align="center"><a href="https://github.com/osmnnuri">🇹🇷 Türkçe</a> · <b>🇬🇧 English</b></p>
 
-<img src="./assets/ryu-flight.svg" width="100%" alt="Osman Nuri · Mobile, web and API development · My dragon mascot Ryu flying under the stars">
+<img src="./assets/ryu-night.svg" width="100%" alt="Osman Nuri · Mobile, web and API development · My dragon mascot Ryu under the stars">
 
 <p align="center">I study Computer Engineering at İnönü University in Türkiye. I build mobile apps and web platforms, from the first sketch to API integration, testing and deployment.</p>
 
@@ -14,29 +14,47 @@
 
 ## Featured projects
 
-**[Yaşarlar 24 Manitou Kiralama](https://github.com/osmnnuri/Yasarlar24ManitouKiralama-Showcase)**　[▶ Live](https://yasarlar24manitoukiralama.com)<br>
+### Yaşarlar 24 Manitou Kiralama
+
 Customers can check service coverage on a map. The business manages content and automatically moderates reviews.<br>
 <sub>JavaScript · Firebase · Cloud Functions · Gemini</sub>
 
-**[Finans Defteri](https://github.com/osmnnuri/FinansDefteri-Showcase)**　[▶ Demo](https://financeapp-997b3.web.app/demo)<br>
+<a href="https://github.com/osmnnuri/Yasarlar24ManitouKiralama-Showcase"><img src="./assets/project-en.svg" alt="Yaşarlar 24 Manitou Kiralama · Project details"></a>&nbsp; <a href="https://yasarlar24manitoukiralama.com"><img src="./assets/visit-en.svg" alt="Yaşarlar 24 Manitou Kiralama · Visit site"></a>
+
+### Finans Defteri
+
 Log expenses by voice, screenshot or keyboard, then track budgets and investments.<br>
 <sub>Flutter · Firebase · ML Kit</sub>
 
-**[DersAsistanım](https://github.com/osmnnuri/dersasistanim-showcase)**　[▶ Live](https://dersasistanim.vercel.app)<br>
+<a href="https://github.com/osmnnuri/FinansDefteri-Showcase"><img src="./assets/project-en.svg" alt="Finans Defteri · Project details"></a>&nbsp; <a href="https://financeapp-997b3.web.app/demo"><img src="./assets/demo-en.svg" alt="Finans Defteri · Try demo"></a>
+
+### DersAsistanım
+
 Plan study sessions around a school timetable, even offline.<br>
 <sub>Flutter · PWA · Offline</sub>
 
-**[Aether World Card Wars](https://github.com/osmnnuri/SM-CardWars-v2-AetherWorldCardWars-Showcase)**　[▶ Live](https://smcardwars.web.app)<br>
+<a href="https://github.com/osmnnuri/dersasistanim-showcase"><img src="./assets/project-en.svg" alt="DersAsistanım · Project details"></a>&nbsp; <a href="https://dersasistanim.vercel.app"><img src="./assets/visit-en.svg" alt="DersAsistanım · Visit site"></a>
+
+### Aether World Card Wars
+
 Build a deck, equip your cards and challenge a friend or the AI.<br>
 <sub>Flutter · Node.js · Firebase</sub>
 
-**[Community](https://github.com/osmnnuri/Community-showcase)**<br>
+<a href="https://github.com/osmnnuri/SM-CardWars-v2-AetherWorldCardWars-Showcase"><img src="./assets/project-en.svg" alt="Aether World Card Wars · Project details"></a>&nbsp; <a href="https://smcardwars.web.app"><img src="./assets/visit-en.svg" alt="Aether World Card Wars · Visit site"></a>
+
+### Community
+
 Our team of four brought announcements, meetings, tasks and chat together in a role-based app.<br>
 <sub>Flutter</sub>
 
-**[DevTrack](https://github.com/osmnnuri/DevTrack-Showcase)**<br>
+<a href="https://github.com/osmnnuri/Community-showcase"><img src="./assets/project-en.svg" alt="Community · Project details"></a>
+
+### DevTrack
+
 Import GitHub repositories, break projects into tasks and track progress.<br>
 <sub>Kotlin · Jetpack Compose · Firebase</sub>
+
+<a href="https://github.com/osmnnuri/DevTrack-Showcase"><img src="./assets/project-en.svg" alt="DevTrack · Project details"></a>
 
 <details>
 <summary><b>Learning Projects</b></summary>

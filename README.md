@@ -1,6 +1,6 @@
 <p align="center"><b>🇹🇷 Türkçe</b> · <a href="https://github.com/osmnnuri/osmnnuri/blob/main/README.en.md">🇬🇧 English</a></p>
 
-<img src="./assets/ryu-flight.svg" width="100%" alt="Osman Nuri · Mobil, web ve API geliştirme · Yıldızların altında uçan ejderha maskotum Ryu">
+<img src="./assets/ryu-night.svg" width="100%" alt="Osman Nuri · Mobil, web ve API geliştirme · Yıldızların altında ejderha maskotum Ryu">
 
 <p align="center">İnönü Üniversitesi’nde Bilgisayar Mühendisliği okuyorum. Mobil uygulamalar ve web platformları geliştiriyorum. Tasarımdan API entegrasyonuna, testten yayına kadar her aşamada çalışıyorum.</p>
 
@@ -14,29 +14,47 @@
 
 ## Öne çıkan projeler
 
-**[Yaşarlar 24 Manitou Kiralama](https://github.com/osmnnuri/Yasarlar24ManitouKiralama-Showcase)**　[▶ Canlı](https://yasarlar24manitoukiralama.com)<br>
+### Yaşarlar 24 Manitou Kiralama
+
 Müşteriler hizmet bölgelerini haritada görebiliyor. İşletme içerikleri panelden yönetiyor, yorumlar otomatik denetleniyor.<br>
 <sub>JavaScript · Firebase · Cloud Functions · Gemini</sub>
 
-**[Finans Defteri](https://github.com/osmnnuri/FinansDefteri-Showcase)**　[▶ Demo](https://financeapp-997b3.web.app/demo)<br>
+<a href="https://github.com/osmnnuri/Yasarlar24ManitouKiralama-Showcase"><img src="./assets/project-tr.svg" alt="Yaşarlar 24 Manitou Kiralama · Proje detayı"></a>&nbsp; <a href="https://yasarlar24manitoukiralama.com"><img src="./assets/visit-tr.svg" alt="Yaşarlar 24 Manitou Kiralama · Siteyi aç"></a>
+
+### Finans Defteri
+
 Gelir ve giderlerini sesle, banka ekran görüntüsüyle veya elle kaydet. Bütçeni ve yatırımlarını takip et.<br>
 <sub>Flutter · Firebase · ML Kit</sub>
 
-**[DersAsistanım](https://github.com/osmnnuri/dersasistanim-showcase)**　[▶ Canlı](https://dersasistanim.vercel.app)<br>
+<a href="https://github.com/osmnnuri/FinansDefteri-Showcase"><img src="./assets/project-tr.svg" alt="Finans Defteri · Proje detayı"></a>&nbsp; <a href="https://financeapp-997b3.web.app/demo"><img src="./assets/demo-tr.svg" alt="Finans Defteri · Demoyu aç"></a>
+
+### DersAsistanım
+
 Ders programına göre çalışma planı oluştur ve internetsiz de kullan.<br>
 <sub>Flutter · PWA · Çevrimdışı</sub>
 
-**[Aether World Card Wars](https://github.com/osmnnuri/SM-CardWars-v2-AetherWorldCardWars-Showcase)**　[▶ Canlı](https://smcardwars.web.app)<br>
+<a href="https://github.com/osmnnuri/dersasistanim-showcase"><img src="./assets/project-tr.svg" alt="DersAsistanım · Proje detayı"></a>&nbsp; <a href="https://dersasistanim.vercel.app"><img src="./assets/visit-tr.svg" alt="DersAsistanım · Siteyi aç"></a>
+
+### Aether World Card Wars
+
 Desteni kur, ekipmanlarını seç ve arkadaşına ya da yapay zekâya karşı oyna.<br>
 <sub>Flutter · Node.js · Firebase</sub>
 
-**[Community](https://github.com/osmnnuri/Community-showcase)**<br>
+<a href="https://github.com/osmnnuri/SM-CardWars-v2-AetherWorldCardWars-Showcase"><img src="./assets/project-tr.svg" alt="Aether World Card Wars · Proje detayı"></a>&nbsp; <a href="https://smcardwars.web.app"><img src="./assets/visit-tr.svg" alt="Aether World Card Wars · Siteyi aç"></a>
+
+### Community
+
 Dört kişilik ekibimizle duyuruları, toplantıları, görevleri ve sohbeti rol tabanlı bir uygulamada topladık.<br>
 <sub>Flutter</sub>
 
-**[DevTrack](https://github.com/osmnnuri/DevTrack-Showcase)**<br>
+<a href="https://github.com/osmnnuri/Community-showcase"><img src="./assets/project-tr.svg" alt="Community · Proje detayı"></a>
+
+### DevTrack
+
 GitHub depolarını içe aktar, projelerini alt görevlere böl ve ilerlemeni takip et.<br>
 <sub>Kotlin · Jetpack Compose · Firebase</sub>
+
+<a href="https://github.com/osmnnuri/DevTrack-Showcase"><img src="./assets/project-tr.svg" alt="DevTrack · Proje detayı"></a>
 
 <details>
 <summary><b>Öğrenme projeleri</b></summary>
