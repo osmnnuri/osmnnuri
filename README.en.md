@@ -1,11 +1,6 @@
 <p align="center"><a href="https://github.com/osmnnuri">🇹🇷 Türkçe</a> · <b>🇬🇧 English</b></p>
 
-<p align="center">
-  <img src="./assets/ryu.png" width="246" alt="Ryu, my dragon mascot, holding a glowing shield"><br>
-  <sub>Meet Ryu, my dragon mascot.</sub>
-</p>
-
-<h1 align="center">Hi, I'm Osman Nuri</h1>
+<img src="./assets/ryu-night.svg" width="100%" alt="Osman Nuri · Mobile, web and API development · My dragon mascot Ryu under the stars">
 
 <p align="center">I study Computer Engineering at İnönü University in Türkiye. I build mobile apps and web platforms, from the first sketch to API integration, testing and deployment.</p>
 

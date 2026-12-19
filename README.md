@@ -1,11 +1,6 @@
 <p align="center"><b>🇹🇷 Türkçe</b> · <a href="https://github.com/osmnnuri/osmnnuri/blob/main/README.en.md">🇬🇧 English</a></p>
 
-<p align="center">
-  <img src="./assets/ryu.png" width="246" alt="Işıklı kalkanıyla ejderha maskotum Ryu"><br>
-  <sub>Ejderha maskotum Ryu ile tanışın.</sub>
-</p>
-
-<h1 align="center">Merhaba, ben Osman Nuri</h1>
+<img src="./assets/ryu-night.svg" width="100%" alt="Osman Nuri · Mobil, web ve API geliştirme · Yıldızların altında ejderha maskotum Ryu">
 
 <p align="center">İnönü Üniversitesi’nde Bilgisayar Mühendisliği okuyorum. Mobil uygulamalar ve web platformları geliştiriyorum. Tasarımdan API entegrasyonuna, testten yayına kadar her aşamada çalışıyorum.</p>
 
