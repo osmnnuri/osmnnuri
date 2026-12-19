@@ -1,6 +1,6 @@
 <p align="center"><b>🇹🇷 Türkçe</b> · <a href="https://github.com/osmnnuri/osmnnuri/blob/main/README.en.md">🇬🇧 English</a></p>
 
-<img src="./assets/ryu-night.svg" width="100%" alt="Osman Nuri · Mobil, web ve API geliştirme · Yıldızların altında ejderha maskotum Ryu">
+<img src="./assets/ryu-alive.svg" width="100%" alt="Osman Nuri · Mobil, web ve API geliştirme · Yıldızların altında ejderha maskotum Ryu">
 
 <p align="center">İnönü Üniversitesi’nde Bilgisayar Mühendisliği okuyorum. Mobil uygulamalar ve web platformları geliştiriyorum. Tasarımdan API entegrasyonuna, testten yayına kadar her aşamada çalışıyorum.</p>
 
