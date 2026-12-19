@@ -1,38 +1,50 @@
 <p align="center"><b>🇹🇷 Türkçe</b> · <a href="https://github.com/osmnnuri/osmnnuri/blob/main/README.en.md">🇬🇧 English</a></p>
 
-<h1 align="center">Merhaba, ben Osman Nuri 👋</h1>
-
 <p align="center">
-  <b>Yazılım geliştirici · Mobil uygulama, web sistemleri ve API entegrasyonu</b><br>
-  İnönü Üniversitesi Bilgisayar Mühendisliği öğrencisi · Türkiye
+  <img src="./assets/ryu.png" width="246" alt="Işıklı kalkanıyla ejderha maskotum Ryu"><br>
+  <sub>Ejderha maskotum Ryu ile tanışın.</sub>
 </p>
 
+<h1 align="center">Merhaba, ben Osman Nuri</h1>
+
+<p align="center">İnönü Üniversitesi’nde Bilgisayar Mühendisliği okuyorum. Mobil uygulamalar ve web platformları geliştiriyorum. Tasarımdan API entegrasyonuna, testten yayına kadar her aşamada çalışıyorum.</p>
+
 <p align="center">
-  <a href="https://osmnnuri.github.io"><img src="https://img.shields.io/badge/Portföy-osmnnuri.github.io-26A69A?style=flat&logo=githubpages&logoColor=white" alt="Portföy"></a>
-  <a href="https://www.linkedin.com/in/osman-nuri-ya%C5%9Far-59901a324/"><img src="https://img.shields.io/badge/LinkedIn-Osman%20Nuri%20YA%C5%9EAR-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:osmannuriyasar57@gmail.com"><img src="https://img.shields.io/badge/E--posta-osmannuriyasar57%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="E-posta"></a>
+  <a href="https://osmnnuri.github.io"><img src="https://img.shields.io/badge/Portföy-osmnnuri.github.io-0B1A3A?labelColor=2E4266&style=flat&logo=githubpages&logoColor=00D9FF" alt="Portföy"></a>
+  <a href="https://www.linkedin.com/in/osman-nuri-ya%C5%9Far-59901a324/"><img src="https://img.shields.io/badge/LinkedIn-Osman%20Nuri%20YA%C5%9EAR-0B1A3A?labelColor=2E4266&style=flat&logo=linkedin&logoColor=00D9FF" alt="LinkedIn"></a>
+  <a href="mailto:osmannuriyasar57@gmail.com"><img src="https://img.shields.io/badge/E--posta-osmannuriyasar57%40gmail.com-0B1A3A?labelColor=2E4266&style=flat&logo=gmail&logoColor=00D9FF" alt="E-posta"></a>
 </p>
 
----
+<img src="./assets/ryu-line.svg" width="100%" alt="">
 
-Gerçek kullanıcıların işine yarayan uygulamalar geliştiriyorum. Canlıda çalışan
-bir işletme sitesinden çevrimdışı çalışan eğitim uygulamalarına kadar fikirden
-yayına tüm süreci üstleniyorum: tasarım, mobil / web uygulama, sunucu tarafı,
-test ve dağıtım.
+## Öne çıkan projeler
 
-## 🚀 Öne çıkan projeler
+**[Yaşarlar 24 Manitou Kiralama](https://github.com/osmnnuri/Yasarlar24ManitouKiralama-Showcase)**　[▶ Canlı](https://yasarlar24manitoukiralama.com)<br>
+Müşteriler hizmet bölgelerini haritada görebiliyor. İşletme içerikleri panelden yönetiyor, yorumlar otomatik denetleniyor.<br>
+<sub>JavaScript · Firebase · Cloud Functions · Gemini</sub>
 
-| Proje | Ne yapıyor? | Teknoloji | |
-|---|---|---|---|
-| **[Yaşarlar 24 Manitou Kiralama](https://github.com/osmnnuri/Yasarlar24ManitouKiralama-Showcase)** | Gerçek bir işletme için sıfırdan geliştirdiğim, canlıda çalışan web platformu: hizmet haritası, otomatik yorum moderasyonu, yönetim paneli, teknik SEO | JavaScript · Firebase · Cloud Functions · Gemini | [▶ Canlı](https://yasarlar24manitoukiralama.com) |
-| **[Finans Defteri](https://github.com/osmnnuri/FinansDefteri-Showcase)** | Sesle, banka ekran görüntüsüyle ya da elle gelir-gider kaydı; bütçe, yatırım ve piyasa takibi | Flutter · Firebase · ML Kit | [▶ Demo](https://financeapp-997b3.web.app/demo) |
-| **[DersAsistanım](https://github.com/osmnnuri/dersasistanim-showcase)** | Ortaöğretim öğrencileri için maskotlu, internetsiz çalışan çalışma asistanı; ders programına göre akıllı plan | Flutter · PWA · Çevrimdışı | [▶ Canlı](https://dersasistanim.vercel.app) |
-| **[Aether World Card Wars](https://github.com/osmnnuri/SM-CardWars-v2-AetherWorldCardWars-Showcase)** | Deste kurup ekipman kuşandığın, yapay zekâya ya da arkadaşına karşı oynanan strateji kart oyunu (v2.0) | Flutter · Node.js · Firebase | [▶ Canlı](https://smcardwars.web.app) |
-| **[Community](https://github.com/osmnnuri/Community-showcase)** | Duyuru, toplantı, görev ve sohbeti tek yerde toplayan rol tabanlı kurum içi iletişim uygulaması · 4 kişilik ekip | Flutter | |
-| **[DevTrack](https://github.com/osmnnuri/DevTrack-Showcase)** | Projeleri alt görevlere bölüp ilerlemeyi yüzdeyle takip eden, GitHub depolarını içe aktaran planlayıcı | Kotlin · Jetpack Compose · Firebase | |
+**[Finans Defteri](https://github.com/osmnnuri/FinansDefteri-Showcase)**　[▶ Demo](https://financeapp-997b3.web.app/demo)<br>
+Gelir ve giderlerini sesle, banka ekran görüntüsüyle veya elle kaydet. Bütçeni ve yatırımlarını takip et.<br>
+<sub>Flutter · Firebase · ML Kit</sub>
+
+**[DersAsistanım](https://github.com/osmnnuri/dersasistanim-showcase)**　[▶ Canlı](https://dersasistanim.vercel.app)<br>
+Ders programına göre çalışma planı oluştur ve internetsiz de kullan.<br>
+<sub>Flutter · PWA · Çevrimdışı</sub>
+
+**[Aether World Card Wars](https://github.com/osmnnuri/SM-CardWars-v2-AetherWorldCardWars-Showcase)**　[▶ Canlı](https://smcardwars.web.app)<br>
+Desteni kur, ekipmanlarını seç ve arkadaşına ya da yapay zekâya karşı oyna.<br>
+<sub>Flutter · Node.js · Firebase</sub>
+
+**[Community](https://github.com/osmnnuri/Community-showcase)**<br>
+Dört kişilik ekibimizle duyuruları, toplantıları, görevleri ve sohbeti rol tabanlı bir uygulamada topladık.<br>
+<sub>Flutter</sub>
+
+**[DevTrack](https://github.com/osmnnuri/DevTrack-Showcase)**<br>
+GitHub depolarını içe aktar, projelerini alt görevlere böl ve ilerlemeni takip et.<br>
+<sub>Kotlin · Jetpack Compose · Firebase</sub>
 
 <details>
-<summary><b>📚 Öğrenme projeleri</b></summary>
+<summary><b>Öğrenme projeleri</b></summary>
 
 <br>
 
@@ -46,42 +58,44 @@ test ve dağıtım.
 
 </details>
 
-> Kaynak kodlar özel depolarda tutuluyor; her projenin vitrin deposunda ayrıntılı anlatım var. İnceleme için talep üzerine paylaşabilirim.
+> Her projenin vitrin deposunda ayrıntılı bilgi bulabilirsiniz. Özel depolardaki kaynak kodlarını talep üzerine inceleme için paylaşabilirim.
 
-## 🛠️ Teknolojiler
+<img src="./assets/ryu-line.svg" width="100%" alt="">
+
+## Teknolojiler
 
 **Mobil**
 <br>
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white" alt="Kotlin">
-<img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" alt="Flutter">
-<img src="https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white" alt="Dart">
-<img src="https://img.shields.io/badge/Android-34A853?style=flat&logo=android&logoColor=white" alt="Android">
-<img src="https://img.shields.io/badge/Room-3DDC84?style=flat&logo=android&logoColor=white" alt="Room">
+<img src="https://img.shields.io/badge/Kotlin-0B1A3A?style=flat&logo=kotlin&logoColor=00D9FF" alt="Kotlin">
+<img src="https://img.shields.io/badge/Jetpack%20Compose-0B1A3A?style=flat&logo=jetpackcompose&logoColor=00D9FF" alt="Jetpack Compose">
+<img src="https://img.shields.io/badge/Flutter-0B1A3A?style=flat&logo=flutter&logoColor=00D9FF" alt="Flutter">
+<img src="https://img.shields.io/badge/Dart-0B1A3A?style=flat&logo=dart&logoColor=00D9FF" alt="Dart">
+<img src="https://img.shields.io/badge/Android-0B1A3A?style=flat&logo=android&logoColor=00D9FF" alt="Android">
+<img src="https://img.shields.io/badge/Room-0B1A3A?style=flat&logo=android&logoColor=00D9FF" alt="Room">
 
 **Web ve sunucu**
 <br>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript">
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3">
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js">
-<img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat&logo=pwa&logoColor=white" alt="PWA">
+<img src="https://img.shields.io/badge/JavaScript-0B1A3A?style=flat&logo=javascript&logoColor=00D9FF" alt="JavaScript">
+<img src="https://img.shields.io/badge/HTML5-0B1A3A?style=flat&logo=html5&logoColor=00D9FF" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS3-0B1A3A?style=flat&logo=css3&logoColor=00D9FF" alt="CSS3">
+<img src="https://img.shields.io/badge/Node.js-0B1A3A?style=flat&logo=nodedotjs&logoColor=00D9FF" alt="Node.js">
+<img src="https://img.shields.io/badge/PWA-0B1A3A?style=flat&logo=pwa&logoColor=00D9FF" alt="PWA">
 
 **Bulut ve araçlar**
 <br>
-<img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat&logo=firebase&logoColor=white" alt="Firebase">
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" alt="Vercel">
-<img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white" alt="Google Cloud">
-<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat&logo=androidstudio&logoColor=white" alt="Android Studio">
+<img src="https://img.shields.io/badge/Firebase-0B1A3A?style=flat&logo=firebase&logoColor=00D9FF" alt="Firebase">
+<img src="https://img.shields.io/badge/Vercel-0B1A3A?style=flat&logo=vercel&logoColor=00D9FF" alt="Vercel">
+<img src="https://img.shields.io/badge/Google%20Cloud-0B1A3A?style=flat&logo=googlecloud&logoColor=00D9FF" alt="Google Cloud">
+<img src="https://img.shields.io/badge/Git-0B1A3A?style=flat&logo=git&logoColor=00D9FF" alt="Git">
+<img src="https://img.shields.io/badge/Android%20Studio-0B1A3A?style=flat&logo=androidstudio&logoColor=00D9FF" alt="Android Studio">
 
 **Diğer diller**
 <br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java">
-<img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black" alt="C">
+<img src="https://img.shields.io/badge/Python-0B1A3A?style=flat&logo=python&logoColor=00D9FF" alt="Python">
+<img src="https://img.shields.io/badge/Java-0B1A3A?style=flat&logo=openjdk&logoColor=00D9FF" alt="Java">
+<img src="https://img.shields.io/badge/C-0B1A3A?style=flat&logo=c&logoColor=00D9FF" alt="C">
 
-## 🎯 Neler yapabilirim?
+## Neler yapabilirim?
 
 - **Mobil uygulama:** Kotlin / Jetpack Compose ile yerel Android ve Flutter ile çok platformlu uygulamalar
 - **Web platformu:** Hızlı, SEO uyumlu, yönetim panelli siteler ve PWA'lar
@@ -89,7 +103,9 @@ test ve dağıtım.
 - **Çevrimdışı çalışma:** Bağlantı yokken çalışan, sonradan eşitlenen uygulamalar
 - **Kalite:** Otomatik testler, temiz mimari, yayından önce canlı ortamda doğrulama
 
-## 📫 İletişim
+<img src="./assets/ryu-line.svg" width="100%" alt="">
+
+## İletişim
 
 **[osmnnuri.github.io](https://osmnnuri.github.io)** · [LinkedIn](https://www.linkedin.com/in/osman-nuri-ya%C5%9Far-59901a324/) · osmannuriyasar57@gmail.com
 
